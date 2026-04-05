@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"Tool called: $CLAUDE_TOOL_NAME\" >> /tmp/claude-tool-log.txt"
+          }
+        ]
+      }
+    ]
+  }
+}
