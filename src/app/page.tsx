@@ -18,7 +18,7 @@ export default function Home() {
             </span>
           </h2>
           <p className="m-0 max-w-[30ch] text-sm opacity-50">
-            Access user data endpoints
+            Access all the user data endpoints
           </p>
         </a>
 
@@ -34,7 +34,7 @@ export default function Home() {
             </span>
           </h2>
           <p className="m-0 max-w-[30ch] text-sm opacity-50">
-            Access post data endpoints
+            Access all the post data endpoints
           </p>
         </a>
 
@@ -50,7 +50,7 @@ export default function Home() {
             </span>
           </h2>
           <p className="m-0 max-w-[30ch] text-sm opacity-50">
-            Access comment data endpoints
+            Access all the comment data endpoints
           </p>
         </a>
 
@@ -66,7 +66,7 @@ export default function Home() {
             </span>
           </h2>
           <p className="m-0 max-w-[30ch] text-sm opacity-50">
-            Access todo data endpoints
+            Access all the todo data endpoints
           </p>
         </a>
       </div>
